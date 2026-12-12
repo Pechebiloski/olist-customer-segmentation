@@ -53,6 +53,8 @@ O conjunto reúne informações sobre pedidos, consumidores, produtos, pagamento
 
 Os arquivos originais devem ser extraídos para a pasta `data/raw/`, mantendo seus nomes originais.
 
+> **Observação:** os arquivos originais não estão versionados neste repositório devido ao seu tamanho. A pasta `data/raw/` deve ser criada localmente após o download e a extração dos dados do Kaggle.
+
 ## Etapas da análise
 
 ### 1. Exploração inicial dos dados
@@ -234,4 +236,5 @@ Projeto independente de estudos e desenvolvimento de portfólio na área de Ciê
 
 Desenvolvido por **Pechebiloski**.
 
-[GitHub](https://github.com/Pechebiloski) · [LinkedIn](https://linkedin.com/in/khethlyn-pechebiloski)
+[GitHub](https://github.com/Pechebiloski) · [LinkedIn](https://www.linkedin.com/in/khethlyn-pechebiloski)
+
