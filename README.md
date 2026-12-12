@@ -97,26 +97,14 @@ O resultado foi exportado para `data/processed/clientes_rfm.csv`.
 
 ### 3. Segmentação de clientes
 
-Arquivo: `03_segmentacao_clientes.ipynb`
+A classificação utiliza seis segmentos:
 
-Aplicação do modelo RFM para avaliar três dimensões do comportamento dos consumidores:
-
-- **Recência (R):** quanto tempo passou desde a última compra.
-- **Frequência (F):** quantas compras foram realizadas.
-- **Valor Monetário (M):** quanto foi gasto em produtos.
-
-As pontuações foram construídas de acordo com a distribuição dos dados e regras adaptadas ao comportamento observado na base.
-
-A classificação atual utiliza seis segmentos:
-
-- Antigos de Baixo Valor
-- Recentes de Ticket Baixo
-- Recentes de Alto Valor
-- Antigos de Alto Valor
 - Recorrentes Ativos
 - Recorrentes Antigos
-
-A segmentação é baseada em regras de negócio aplicadas às pontuações RFM, não em um algoritmo de clustering.
+- Recentes de Alto Valor
+- Recentes de Menor Gasto
+- Antigos de Alto Valor
+- Antigos de Baixo Valor
 
 ### 4. Exploração complementar
 
@@ -140,6 +128,11 @@ Os resultados abaixo foram obtidos nas execuções registradas nos notebooks.
 - 99.441 registros na tabela de clientes.
 - 96.096 consumidores únicos na base original.
 - 93.358 consumidores na base analítica de pedidos entregues.
+- A base utilizada na segmentação RFM contém 93.358 consumidores.
+- Na exploração complementar, foram analisados 93.350 consumidores.
+- Essa diferença de oito registros decorre de diferenças entre as bases
+analíticas utilizadas nas etapas. Portanto, os resultados de cada
+notebook devem ser interpretados considerando sua respectiva população.
 
 ### Comportamento de compra
 
@@ -221,15 +214,22 @@ A execução do segundo notebook gera a base processada utilizada na etapa de se
 - Tabelas com múltiplos registros por pedido exigem agregação adequada antes de cruzamentos analíticos.
 - A segmentação atual utiliza regras de classificação construídas a partir das pontuações RFM.
 
-## Próximas etapas
+## Possíveis evoluções
 
-- Refinar a interpretação e nomenclatura dos segmentos.
+O escopo principal do projeto foi concluído, contemplando a exploração
+dos dados, a preparação da base analítica, a segmentação RFM e as
+análises complementares.
+
+Como possibilidades de evolução futura, destacam-se:
+
 - Aprofundar a análise de retenção e recompra.
 - Investigar oportunidades comerciais por perfil de consumidor.
-- Revisar indicadores financeiros considerando valores de frete e pagamentos.
+- Avaliar indicadores financeiros incluindo diferentes componentes
+  dos pagamentos e custos de frete.
 - Desenvolver uma apresentação executiva dos resultados.
-- Avaliar métodos adicionais de segmentação, conforme a necessidade analítica.
-
+- Comparar a segmentação baseada em regras RFM com métodos adicionais,
+  como algoritmos de clustering.
+  
 ## Sobre o projeto
 
 Projeto independente de estudos e desenvolvimento de portfólio na área de Ciência de Dados e Análise de Dados.
