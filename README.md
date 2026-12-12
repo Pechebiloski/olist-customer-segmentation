@@ -97,6 +97,16 @@ O resultado foi exportado para `data/processed/clientes_rfm.csv`.
 
 ### 3. Segmentação de clientes
 
+Arquivo: `03_segmentacao_clientes.ipynb`
+
+Aplicação do modelo RFM para classificar os consumidores considerando três dimensões:
+
+- **Recência (R):** tempo desde a última compra.
+- **Frequência (F):** quantidade de pedidos realizados.
+- **Valor Monetário (M):** valor total gasto com produtos.
+
+As pontuações foram combinadas para construir uma classificação baseada em regras de negócio.
+
 A classificação utiliza seis segmentos:
 
 - Recorrentes Ativos
@@ -105,6 +115,8 @@ A classificação utiliza seis segmentos:
 - Recentes de Menor Gasto
 - Antigos de Alto Valor
 - Antigos de Baixo Valor
+
+A etapa também apresenta análises gráficas da distribuição dos consumidores e do comportamento financeiro por segmento.
 
 ### 4. Exploração complementar
 
@@ -130,9 +142,8 @@ Os resultados abaixo foram obtidos nas execuções registradas nos notebooks.
 - 93.358 consumidores na base analítica de pedidos entregues.
 - A base utilizada na segmentação RFM contém 93.358 consumidores.
 - Na exploração complementar, foram analisados 93.350 consumidores.
-- Essa diferença de oito registros decorre de diferenças entre as bases
-analíticas utilizadas nas etapas. Portanto, os resultados de cada
-notebook devem ser interpretados considerando sua respectiva população.
+
+Foi observada uma diferença de oito registros entre as populações reportadas. A causa dessa diferença ainda não foi isolada; por isso, os resultados de cada notebook devem ser interpretados considerando sua respectiva população.
 
 ### Comportamento de compra
 
@@ -150,9 +161,13 @@ Os resultados indicam uma associação entre atrasos na entrega e avaliações m
 
 ### Pagamentos
 
-- Cartão de crédito representa aproximadamente 73,92% dos registros de pagamento.
+Na distribuição dos registros de pagamento:
+
+- Cartão de crédito representa aproximadamente 73,92%.
 - Boleto representa aproximadamente 19,04%.
 - A mediana de parcelas é de uma vez.
+
+Esses indicadores descrevem registros de pagamento, que podem apresentar múltiplas ocorrências para um mesmo pedido. Portanto, não representam diretamente a proporção de pedidos ou consumidores.
 
 ### Segmentação RFM
 
@@ -212,24 +227,21 @@ A execução do segundo notebook gera a base processada utilizada na etapa de se
 - A recência é calculada em relação ao dia seguinte à última data de compra observada na base analítica.
 - Os registros ausentes não são preenchidos artificialmente sem justificativa.
 - Tabelas com múltiplos registros por pedido exigem agregação adequada antes de cruzamentos analíticos.
-- A segmentação atual utiliza regras de classificação construídas a partir das pontuações RFM.
+- A segmentação atual utiliza regras de classificação construídas a partir das pontuações RFM, não algoritmos de clustering.
+- As análises complementares respeitam a granularidade de cada conjunto de dados, especialmente em tabelas de pagamentos, itens e avaliações.
 
 ## Possíveis evoluções
 
-O escopo principal do projeto foi concluído, contemplando a exploração
-dos dados, a preparação da base analítica, a segmentação RFM e as
-análises complementares.
+O escopo principal do projeto foi concluído, contemplando a exploração dos dados, a preparação da base analítica, a segmentação RFM e as análises complementares.
 
 Como possibilidades de evolução futura, destacam-se:
 
 - Aprofundar a análise de retenção e recompra.
 - Investigar oportunidades comerciais por perfil de consumidor.
-- Avaliar indicadores financeiros incluindo diferentes componentes
-  dos pagamentos e custos de frete.
+- Avaliar indicadores financeiros incluindo diferentes componentes dos pagamentos e custos de frete.
 - Desenvolver uma apresentação executiva dos resultados.
-- Comparar a segmentação baseada em regras RFM com métodos adicionais,
-  como algoritmos de clustering.
-  
+- Comparar a segmentação baseada em regras RFM com métodos adicionais, como algoritmos de clustering.
+
 ## Sobre o projeto
 
 Projeto independente de estudos e desenvolvimento de portfólio na área de Ciência de Dados e Análise de Dados.
@@ -237,4 +249,3 @@ Projeto independente de estudos e desenvolvimento de portfólio na área de Ciê
 Desenvolvido por **Pechebiloski**.
 
 [GitHub](https://github.com/Pechebiloski) · [LinkedIn](https://www.linkedin.com/in/khethlyn-pechebiloski)
-
